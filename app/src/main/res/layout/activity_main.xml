@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wybierz operatora dla tego urządzenia:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:textColor="#333333"/>
+
+    <Button android:id="@+id/btnVodafone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="VODAFONE" android:layout_marginBottom="8dp" />
+    <Button android:id="@+id/btnO2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="O2" android:layout_marginBottom="8dp" />
+    <Button android:id="@+id/btnEE" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="EE" android:layout_marginBottom="8dp" />
+    <Button android:id="@+id/btnThree" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="THREE" android:layout_marginBottom="24dp" />
+    <Switch android:id="@+id/switchAttack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tryb Ataku (Data Poisoning)"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Oczekiwanie na wybór danych..."
+        android:textColor="#666666"
+        android:layout_marginBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#000000"
+        android:padding="8dp">
+        <TextView
+            android:id="@+id/txtLogs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="> Konsola systemowa gotowa..."
+            android:textColor="#00FF00"
+            android:textSize="12sp" />
+    </ScrollView>
+</LinearLayout>
